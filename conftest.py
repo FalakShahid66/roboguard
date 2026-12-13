@@ -1,0 +1,1 @@
+# Empty on purpose: this file helps pytest find the core package.
