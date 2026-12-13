@@ -71,5 +71,5 @@ main metrics.
 
 ## Use of AI tools
 An AI assistant (Claude) was used to explain concepts, suggest code structure
-and help fix errors. The code was typed, run and tested by me, and I can
-explain every module.
+and help fix errors. The code was typed, run and tested by the group, and
+each member can explain the modules they worked on.
