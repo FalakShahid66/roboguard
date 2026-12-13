@@ -1,0 +1,1 @@
+# Marks the core folder as a Python package.
